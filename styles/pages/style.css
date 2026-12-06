@@ -1,0 +1,14 @@
+
+
+.hero {
+  background-image: url(../images/hero.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 170px;
+  padding: 10px 14px;
+}
+.hero__title {
+  margin: 0;
+  color: #fff;
+  font-size: 28px;
+}
