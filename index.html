@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="./styles/common/common.css" />
     <link rel="stylesheet" href="./styles/common/header.css" />
     <link rel="stylesheet" href="./styles/pages/style.css" />
+    <link rel="stylesheet" href="./styles/parts/table.css" />
+    <link rel="stylesheet" href="./styles/common/footer.css" />
     <title>Document</title>
   </head>
   <body>
@@ -27,54 +29,163 @@
         </h1>
       </section>
 
-      <img src="../images/groomer.jpg" />
-      <img src="../images/syannpu.jpg" />
+      <section id="store-info">
+        <div class="flex m20">
+          <img class="mr20" src="../images/groomer.jpg" />
+          <img src="../images/shampoo.jpg" />
+        </div>
+      </section>
 
-      <table border=" 1">
-        <tr>
-          <th></th>
-          <th>トリミングコース</th>
-          <th>シャンプーコース</th>
-        </tr>
-        <tr>
-          <td>超小型犬</td>
-          <td>￥6000～</td>
-          <td>￥3500～</td>
-        </tr>
-        <tr>
-          <td>小型犬</td>
-          <td>￥7000～</td>
-          <td>￥4500～</td>
-        </tr>
-        <tr>
-          <td>中型犬</td>
-          <td>￥10000～</td>
-          <td>￥6500～</td>
-        </tr>
-        <tr>
-          <td>大型犬</td>
-          <td>￥15000～</td>
-          <td>￥9000～</td>
-        </tr>
-      </table>
+      <section id="set-amount">
+        <table class="m-auto" border=" 1">
+          <tr>
+            <th></th>
+            <th>トリミングコース</th>
+            <th>シャンプーコース</th>
+          </tr>
+          <tr>
+            <td>超小型犬</td>
+            <td>￥6000～</td>
+            <td>￥3500～</td>
+          </tr>
+          <tr>
+            <td>小型犬</td>
+            <td>￥7000～</td>
+            <td>￥4500～</td>
+          </tr>
+          <tr>
+            <td>中型犬</td>
+            <td>￥10000～</td>
+            <td>￥6500～</td>
+          </tr>
+          <tr>
+            <td>大型犬</td>
+            <td>￥15000～</td>
+            <td>￥9000～</td>
+          </tr>
+        </table>
+      </section>
 
       <section class="reviews">
-        <h1>口コミ</h1>
+        <div>
+          <h2 class="text-center">口コミ</h2>
 
-        <article class="reviews-text">
-          <p>
-            （30代・女性）
-            初めて犬を飼うので不安でしたが色々と丁寧に教えていただき、自分に合う子を一緒に考えてもらえました。無理に進められることなく、安心して決められました。
-          </p>
-        </article>
+          <article class="flex">
+            <div class="reviews-text">
+              <p>
+                （30代・女性）
+                初めて犬を飼うので不安でしたが色々と丁寧に教えていただき、自分に合う子を一緒に考えてもらえました。無理に進められることなく、安心して決められました。
+              </p>
+            </div>
 
-        <article class="reviews-text">
-          <p>
-            （50代・女性）
-            スタッフの方が声をかけて優しく対応してくれました。仕上がりもイメージ通りで毛質に合ったお手入れ方法も教えてもらえました。
-          </p>
-        </article>
+            <div class="reviews-text">
+              <p>
+                （50代・女性）
+                スタッフの方が声をかけて優しく対応してくれました。仕上がりもイメージ通りで毛質に合ったお手入れ方法も教えてもらえました。
+              </p>
+            </div>
+          </article>
+        </div>
       </section>
+
+      <section class="starf-blog">
+        <div class="starf-blog__imer">
+          <h2 class="starf-blog__title">スタッフブログ</h2>
+        </div>
+      </section>
+
+      <section class="starf">
+        <div class="starf-card">
+          <h3 class="starf-title">販売スタッフ</h3>
+          <div class="starf-body">
+            <img src="images/starf.jpg" alt="販売スタッフ" class="starf-img" />
+            <p class="starf-text">
+              接客、提案<br />購入後のフォローが<br />主な仕事です
+            </p>
+          </div>
+        </div>
+        <div class="starf-card">
+          <h3 class="starf-title">トリマー</h3>
+          <div class="starf-body">
+            <img
+              class="starf-img"
+              src="images/grooming.jpg"
+              alt="トリマー"
+              class="starf-img"
+            />
+            <p class="starf-text">
+              シャンプー<br />トリミング<br />爪切りなどが<br />主なお仕事です。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact">
+        <form action="#" method="post" class="contact-form">
+          <h2 class="contact-title">お問い合わせ</h2>
+
+          <div class="contact-item">
+            <label for="last-name">お名前</label>
+            <div class="contact-row contact-row--name">
+              <input type="text" id="last-name" name="last-name" />
+              <input type="text" id="first-name" name="first-name" />
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <label for="tel1">お電話番号</label>
+            <div class="contact-row">
+              <input type="tel" id="tel1" name="tel1" />
+              <span>-</span>
+              <input type="tel" name="tel2" />
+              <span></span>
+              <input type="tel" name="tel3" />
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <label for="mail1">メールアドレス</label>
+            <div class="contact-row contact-row--mail">
+              <input type="text" id="mail1" name="mail2" />
+              <span>@</span>
+              <input type="text" name="mail1" />
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <label for="message">お問い合わせ内容</label>
+            <textarea id="message" name="message" rows="8"></textarea>
+          </div>
+
+          <div class="contact-button-area">
+            <button type="submit" class="contact-button">送信</button>
+          </div>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <ul class="footer-menu">
+            <li><a href="#">メニュー</a></li>
+            <li><a href="#">口コミ</a></li>
+            <li><a href="#">スタッフ</a></li>
+            <li><a href="#">お問い合わせ</a></li>
+          </ul>
+
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="PET" />
+          </div>
+
+          <ul class="footer-menu">
+            <li><a href="#">アクセス</a></li>
+            <li><a href="#">企業情報</a></li>
+          </ul>
+        </div>
+
+        <p class="copyright">
+          &copy; 2026　ペットショップ　All Rights Reserved.
+        </p>
+      </footer>
     </main>
   </body>
 </html>

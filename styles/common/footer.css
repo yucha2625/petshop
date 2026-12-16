@@ -1,0 +1,46 @@
+.footer {
+  background-color: #fbf3b0;
+  padding: 30px 20px 10px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-menu li {
+  margin-bottom: 6px;
+  padding-left: 24px;
+  background: url("images/paw.png") no-repet left center;
+  background-size: 16px;
+}
+
+.footer-menu a {
+  color: #000;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.footer-logo img {
+  width: 140px;
+}
+
+.copyright {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+.footer-menu li::before {
+  content: "🐾";
+  margin-right: 6px;
+}

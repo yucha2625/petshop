@@ -1,16 +1,140 @@
 .hero {
-  background-image: url(../images/hero.jpg);
+  background-image: url(../../images/hero.jpg);
   background-size: cover;
   background-position: center;
   height: 170px;
   padding: 10px 14px;
 }
+
 .hero__title {
   margin: 0;
-  color: #1c1919;
+  color: #fff;
   font-size: 28px;
 }
+
 .reviews-text {
   width: 300px;
   background-color: yellow;
+}
+
+.reviews .flex {
+  justify-content: center;
+  gap: 20px;
+}
+
+.store-img {
+  display: flex;
+}
+
+.starf-blog__title {
+  text-align: center;
+}
+
+.starf-blog__imer {
+  display: flex;
+  justify-content: center;
+}
+
+.starf {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.starf-card {
+  width: 370px;
+  flex-shrink: 0;
+  padding: 30px 20px 40px;
+  background-color: #f7f96e;
+}
+
+.starf-title {
+  margin: 0 0 25px;
+  font-size: 24px;
+}
+
+.starf-body {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.starf-img {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.starf-text {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.contact {
+  padding: 40px 20px;
+}
+.contact-form {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 50px 50px;
+  background-color: #aaf7e6;
+  border-radius: 30px;
+}
+.contact-title {
+  margin: 0 0 40px;
+  text-align: center;
+  font-size: 40px;
+}
+.contact-item {
+  margin-bottom: 30px;
+}
+.contact-item label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.contact-row input {
+  flex: 1;
+  min-width: 0;
+  height: 55px;
+  border: none;
+  background-color: #fff;
+  font-size: 18px;
+}
+.contact-row span {
+  font-size: 24px;
+}
+.contact-row--name {
+  gap: 40px;
+}
+.contact-row--mail {
+  width: 70%;
+}
+.contact-item textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  background-color: #fff;
+  font-size: 18px;
+  resize: vertical;
+}
+.contact-button-area {
+  margin-top: 40px;
+  text-align: center;
+}
+.contact-button {
+  width: 120px;
+  height: 40px;
+  border: none;
+  background-color: #4a5ff7;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
 }

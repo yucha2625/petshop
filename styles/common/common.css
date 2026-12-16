@@ -1,3 +1,23 @@
 .flex {
+  /* 子要素を */
   display: flex;
+}
+
+.m20 {
+  margin: 20px;
+}
+
+.mr20 {
+  margin-right: 20px;
+}
+
+.m-auto {
+  /* 0は上下の余白を０にしています
+  オートは両端の幅を自動で合わせています。 */
+  margin: 0 auto;
+}
+
+.text-center {
+  /* テキストを中央ぞろえにしている */
+  text-align: center;
 }
