@@ -14,12 +14,22 @@
 
 .reviews-text {
   width: 300px;
-  background-color: yellow;
+  background-color: #f7e52a;
+  border-radius: 20px;
+  padding: 16px;
 }
 
 .reviews .flex {
   justify-content: center;
   gap: 20px;
+}
+
+.reviews__title {
+  font-family: "Train One", sans-serif;
+  font-size: 36px;
+  color: #fff;
+  -webkit-text-stroke: 4px #2a3cff;
+  paint-order: stroke fill;
 }
 
 .store-img {
