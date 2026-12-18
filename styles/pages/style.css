@@ -3,13 +3,17 @@
   background-size: cover;
   background-position: center;
   height: 500px;
-  padding: 10px 14px;
+  padding: 30px 40px;
 }
 
 .hero__title {
   margin: 0;
   color: #fff;
-  font-size: 28px;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.2;
+  -webkit-text-stroke: 16px #e60012;
+  paint-order: stroke fill;
 }
 
 .reviews-text {
@@ -19,17 +23,38 @@
   padding: 16px;
 }
 
-.reviews .flex {
-  justify-content: center;
-  gap: 20px;
+.reviews {
+  background-color: #f0f7a3;
+  padding: 60px 0 80px;
+  max-width: 1130px;
+  margin: 0 auto;
 }
 
 .reviews__title {
   font-family: "Train One", sans-serif;
-  font-size: 36px;
+  font-size: 48px;
   color: #fff;
-  -webkit-text-stroke: 4px #2a3cff;
+  -webkit-text-stroke: 8px #2a3cff;
   paint-order: stroke fill;
+  margin: 0 0 50px;
+}
+
+.reviews .flex {
+  justify-content: center;
+  gap: 120px;
+}
+
+.reviews .flex > * {
+  width: 400px;
+  box-sizing: border-box;
+  padding: 24px 16px;
+  background-color: #f7e52b;
+  border-radius: 40px;
+  font-family: "Zen Meru Gothic", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.8;
+  text-align: left;
 }
 
 .store-img {
