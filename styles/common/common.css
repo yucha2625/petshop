@@ -1,6 +1,13 @@
 .flex {
   /* 子要素を */
   display: flex;
+  justify-content: center;
+  gap: 88px;
+}
+
+flex img {
+  width: 42%;
+  height: auto;
 }
 
 .m20 {

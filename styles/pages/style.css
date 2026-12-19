@@ -16,6 +16,10 @@
   paint-order: stroke fill;
 }
 
+.flex img {
+  border-radius: 24px;
+}
+
 .reviews-text {
   width: 300px;
   background-color: #f7e52a;
@@ -61,13 +65,23 @@
   display: flex;
 }
 
-.starf-blog__title {
-  text-align: center;
-}
-
 .starf-blog__imer {
   display: flex;
   justify-content: center;
+  align-items: center;
+  background-color: #aec6f8;
+  padding: 20px o;
+  margin: 0 42px;
+}
+
+.starf-blog__title {
+  margin: 0;
+  text-align: center;
+  font-family: "Dela Gothic One", sans-serif;
+  font-size: 48px;
+  color: #fff;
+  -webkit-text-stroke: 6px #d6379b;
+  paint-order: stroke fill;
 }
 
 .starf {
