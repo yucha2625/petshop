@@ -70,8 +70,8 @@
   justify-content: center;
   align-items: center;
   background-color: #aec6f8;
-  padding: 20px o;
-  margin: 0 42px;
+  padding: 20px 0;
+  margin: 60px 42px 40px;
 }
 
 .starf-blog__title {
@@ -95,6 +95,7 @@
   flex-shrink: 0;
   padding: 30px 20px 40px;
   background-color: #f7f96e;
+  font-family: "Yusei Magic", sans-serif;
 }
 
 .starf-title {
