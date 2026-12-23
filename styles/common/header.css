@@ -9,6 +9,12 @@
   width: 100px;
 }
 
+.header .flex {
+  display: flex;
+  justify-content: flex-end;
+  gap: 32px;
+}
+
 .menu-list {
   margin-left: 15px;
 }
