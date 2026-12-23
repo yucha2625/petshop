@@ -1,3 +1,15 @@
+teble,
+table th,
+table td {
+  font-family: "Zen Kurenaido", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+table {
+  margin: 60px auto;
+}
+
 #set-amount table {
   width: 90%;
   max-width: 800px;
@@ -30,5 +42,6 @@
 }
 
 #set-amount {
+  padding-top: 40px;
   padding-bottom: 60px;
 }
