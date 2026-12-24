@@ -35,7 +35,7 @@
 }
 
 .reviews__title {
-  font-family: 'Train One', sans-serif;
+  font-family: "Train One", sans-serif;
   font-size: 48px;
   color: #fff;
   -webkit-text-stroke: 8px #2a3cff;
@@ -54,7 +54,7 @@
   padding: 24px 16px;
   background-color: #f7e52b;
   border-radius: 40px;
-  font-family: 'Zen Meru Gothic', sans-serif;
+  font-family: "Zen Meru Gothic", sans-serif;
   font-size: 18px;
   font-weight: 700;
   line-height: 1.8;
@@ -65,7 +65,7 @@
   display: flex;
 }
 
-.starf-blog__imer {
+.staff-blog__imer {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -74,49 +74,49 @@
   margin: 60px 0 40px;
 }
 
-.starf-blog__title {
+.staff-blog__title {
   margin: 0;
   text-align: center;
-  font-family: 'Dela Gothic One', sans-serif;
+  font-family: "Dela Gothic One", sans-serif;
   font-size: 48px;
   color: #fff;
   -webkit-text-stroke: 6px #d6379b;
   paint-order: stroke fill;
 }
 
-.starf {
+.staff {
   display: flex;
   justify-content: center;
   gap: 60px;
 }
 
-.starf-card {
+.staff-card {
   width: 400px;
   flex-shrink: 0;
   padding: 30px 20px 40px;
   background-color: #f7f96e;
-  font-family: 'Yusei Magic', sans-serif;
+  font-family: "Yusei Magic", sans-serif;
 }
 
-.starf-title {
+.staff-title {
   margin: 0 0 25px;
   font-size: 24px;
 }
 
-.starf-body {
+.staff-body {
   display: flex;
   align-items: flex-starf;
   gap: 15px;
 }
 
-.starf-img {
+.staff-img {
   width: 165px;
   height: 165px;
   border-radius: 50%;
   object-fit: cover;
 }
 
-.starf-text {
+.staff-text {
   margin: 45px 0 0;
   line-height: 1.8;
 }
@@ -135,7 +135,7 @@
   margin: 0 0 40px;
   text-align: center;
   font-size: 40px;
-  font-family: 'RocknRoll One', sans-serif;
+  font-family: "RocknRoll One", sans-serif;
   font-weight: 700;
 }
 .contact-item {
@@ -267,7 +267,6 @@
 .box-g {
   background: green;
 }
-
 
 @media (min-width: 765px) {
   .test {
