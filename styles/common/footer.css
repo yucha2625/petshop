@@ -56,3 +56,26 @@
   content: "🐾";
   margin-right: 16px;
 }
+
+@media (max-width: 767px) {
+  .footer-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 30px;
+    padding-left: o;
+  }
+  .footer-logo {
+    position: static;
+    transform: none;
+    order: -1;
+    width: 100%;
+    text-align: center;
+  }
+  .footer-menu a {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .copyright {
+    font-size: 14px;
+  }
+}
