@@ -1,4 +1,4 @@
-teble,
+table,
 table th,
 table td {
   font-family: "Zen Kurenaido", sans-serif;
@@ -10,7 +10,7 @@ table {
   margin: 60px auto;
 }
 
-#set-amount table {
+.set-amount table {
   width: 90%;
   max-width: 800px;
   margin: 0 auto;
@@ -20,28 +20,28 @@ table {
   color: #000;
 }
 
-#set-amount th,
-#set-amount td {
+.set-amount th,
+.set-amount td {
   border: 1px solid #000;
   height: 60px;
   padding: 8px 16px;
   vertical-align: middle;
 }
 
-#set-amount th {
+.set-amount th {
   font-weight: normal;
   text-align: center;
 }
 
-#set-amount td {
+.set-amount td {
   text-align: center;
 }
 
-#set-amount td:first-child {
+.set-amount td:first-child {
   text-align: left;
 }
 
-#set-amount {
+.set-amount {
   padding-top: 40px;
   padding-bottom: 60px;
 }

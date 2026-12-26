@@ -17,6 +17,17 @@
   gap: 32px;
 }
 
+.menu-list a {
+  display: inline-block;
+  padding: 20px 24px;
+  transition: opacaty 0.3s;
+}
+
+.menu-list a:hover {
+  opacity: 0.4;
+  background-color: rgb(240, 197, 215);
+}
+
 .menu-list {
   margin-left: 15px;
 }
