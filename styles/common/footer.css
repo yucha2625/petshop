@@ -24,9 +24,6 @@
 
 .footer-menu li {
   margin-bottom: 6px;
-  padding-left: 24px;
-  background: url("images/paw.png") no-repet left center;
-  background-size: 16px;
 }
 
 .footer-menu a {
@@ -62,7 +59,7 @@
     flex-wrap: wrap;
     justify-content: center;
     gap: 20px 30px;
-    padding-left: o;
+    padding-left: 0;
   }
   .footer-logo {
     position: static;
