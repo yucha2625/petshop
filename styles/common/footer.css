@@ -57,7 +57,7 @@
   margin-right: 16px;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
   .footer-inner {
     flex-wrap: wrap;
     justify-content: center;

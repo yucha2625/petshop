@@ -204,6 +204,25 @@
   }
 }
 
+@media (max-width: 1023px) {
+  .header {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+  }
+  .header .flex {
+    justify-content: center;
+    gap: 16px;
+  }
+  .header .menu-list {
+    margin: 0;
+  }
+  .header .menu-list a {
+    padding: 12px 8px;
+    white-space: nowrap;
+  }
+}
+
 .box-size {
   width: 200px;
   height: 100px;
