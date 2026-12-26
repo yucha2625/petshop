@@ -149,6 +149,14 @@
   }
 }
 
+@media (max-width: 767px) {
+  .staff {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+}
+
 .box-size {
   width: 200px;
   height: 100px;
