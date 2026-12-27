@@ -169,6 +169,7 @@
   }
 }
 
+/* max-width が二つあるので一つ消しましょう */
 @media (max-width: 767px) {
   .staff {
     flex-direction: column;
@@ -177,6 +178,7 @@
   }
 }
 
+/* header の内容は header.css に書きましょう */
 @media (max-width: 767px) {
   .header {
     flex-direction: column;

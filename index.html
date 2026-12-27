@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./styles/parts/table.css" />
     <link rel="stylesheet" href="./styles/common/footer.css" />
     <link rel="stylesheet" href="styles/parts/form.css" />
+    <!-- footer が一番下 -->
     <link
       href="https://fonts.googleapis.com/css2?family=Train+One&display=swap"
       rel="stylesheet"
@@ -20,12 +21,18 @@
     <header class="header">
       <img class="header__logo" src="./images/logo.png" alt="PET ロゴ" />
       <nav>
-        <ul class="flex">
+        <button class="hamburger" type="button" aria-label="メニュー">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+        <ul class="flex" id="global-menu">
           <li class="menu-list">
-            <a href="" class="underline">スタッフブログ</a>
+            <a href="/" class="underline">スタッフブログ</a>
           </li>
           <li class="menu-list">
-            <a href="" class="underline">口コミ</a>
+            <!-- 口コミページをつくらないなら、#reviews -->
+            <a href="./review.html" class="underline">口コミ</a>
           </li>
           <li class="menu-list">
             <a href="#contact" class="underline">お問い合わせ</a>
@@ -206,5 +213,10 @@
         </p>
       </footer>
     </main>
+    <!-- 
+      JavaScript は <body> タグの中に直接呼び出す
+      <script> タグを使い、src のなかに link を入れる
+    -->
+    <script src="./js/main.js"></script>
   </body>
 </html>

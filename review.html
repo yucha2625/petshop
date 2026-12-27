@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/common/reset.css" />
+    <link rel="stylesheet" href="./styles/common/common.css" />
+    <link rel="stylesheet" href="./styles/common/header.css" />
+    <link rel="stylesheet" href="./styles/pages/review.css" />
+    <link rel="stylesheet" href="./styles/common/footer.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Train+One&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="header">
+      <img class="header__logo" src="./images/logo.png" alt="PET ロゴ" />
+      <nav>
+        <button class="hamburger" type="button" aria-label="メニュー">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+        <ul class="flex" id="global-menu">
+          <li class="menu-list">
+            <a href="/" class="underline">スタッフブログ</a>
+          </li>
+          <li class="menu-list">
+            <a href="/" class="underline">口コミ</a>
+          </li>
+          <li class="menu-list">
+            <!-- 
+              contact.html があれば、./contact.html
+              reviews のなかは contact が無い為、./index.html#contact
+            -->
+            <a href="./index.html#contact" class="underline">お問い合わせ</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>口コミ</h1>
+
+      <section id="reviews" class="reviews">
+        <div>
+          <h2 class="text-center reviews__title">口コミ</h2>
+
+          <article class="flex">
+            <div class="reviews-text">
+              <p>
+                （30代・女性）<br />
+                初めて犬を飼うので不安でしたが色々と丁寧に教えていただき、自分に合う子を一緒に考えてもらえました。無理に進められることなく、安心して決められました。
+              </p>
+            </div>
+
+            <div class="reviews-text">
+              <p>
+                （50代・女性）<br />
+                スタッフの方が声をかけて優しく対応してくれました。仕上がりもイメージ通りで毛質に合ったお手入れ方法も教えてもらえました。
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <ul class="footer-menu">
+            <li><a href="#">メニュー</a></li>
+            <li><a href="#">口コミ</a></li>
+            <li><a href="#">スタッフ</a></li>
+            <li><a href="#">お問い合わせ</a></li>
+          </ul>
+
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="PET" />
+          </div>
+
+          <ul class="footer-menu">
+            <li><a href="#">アクセス</a></li>
+            <li><a href="#">企業情報</a></li>
+          </ul>
+        </div>
+
+        <p class="copyright">
+          &copy; 2026　ペットショップ　All Rights Reserved.
+        </p>
+      </footer>
+    </main>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

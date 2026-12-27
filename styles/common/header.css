@@ -20,12 +20,15 @@
 .menu-list a {
   display: inline-block;
   padding: 20px 24px;
-  transition: opacaty 0.3s;
+  /* マウスを離したとき（元に戻るとき）の速さ */
+  transition: opacity 0.2s, background-color 0.2s;
 }
 
 .menu-list a:hover {
   opacity: 0.4;
   background-color: rgb(240, 197, 215);
+  /* マウスを乗せたとき（変わるとき）の速さ */
+  transition: opacity 0.4s, background-color 0.4s;
 }
 
 .menu-list {
@@ -55,4 +58,95 @@
   background-position: 0% 100%;
   background-size: 100% 0.06em;
   transition-duration: 0.24s;
+}
+
+/* ===== ハンバーガーボタン（PCでは非表示） ===== */
+.hamburger {
+  display: none;
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 110;
+}
+
+.hamburger__line {
+  position: absolute;
+  left: 10px;
+  width: 24px;
+  height: 2px;
+  background-color: black;
+  transition: transform 0.5s, opacity 0.5s;
+}
+
+.hamburger__line:nth-child(1) {
+  top: 14px;
+}
+.hamburger__line:nth-child(2) {
+  top: 21px;
+}
+.hamburger__line:nth-child(3) {
+  top: 28px;
+}
+
+/* 開いたときは × にする */
+.hamburger.is-open .hamburger__line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger.is-open .hamburger__line:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.is-open .hamburger__line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ===== スマホ：ハンバーガーメニュー ===== */
+@media (max-width: 767px) {
+  .header {
+    position: relative;
+    flex-direction: row;
+    padding: 10px 16px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* メニュー本体：通常は隠しておく */
+  /* display: none だと transition が効かないので、
+     「透明（opacity: 0）＋ 見えない扱い（visibility: hidden）＋ 少し上にずらす」で隠す */
+  .header .flex {
+    display: flex;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.5s, visibility 0.5s, transform 0.5s;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+  }
+
+  /* ボタンが押されたら表示（0.5秒かけて ふわっと下りてくる） */
+  .header .flex.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .header .menu-list a {
+    display: block;
+    padding: 16px 24px;
+    font-size: 16px;
+    text-align: center; /* リンクを中央揃え */
+    border-top: 1px solid #eee;
+  }
 }
