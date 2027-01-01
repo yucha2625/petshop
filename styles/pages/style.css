@@ -6,25 +6,13 @@
   padding: 30px 40px;
 }
 
-.header__logo {
-  height: 50px;
-  width: auto;
-}
-
-.header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 40px;
-}
-
 .hero__title {
   margin: 0;
   color: #fff;
-  font-size: 64px;
+  font-size: clamp(28px, 7vw, 64px);
   font-weight: 700;
   line-height: 1.2;
-  -webkit-text-stroke: 16px #e60012;
+  -webkit-text-stroke: 0.25em #e60012;
   paint-order: stroke fill;
 }
 
@@ -103,7 +91,7 @@
   align-items: center;
   background-color: #aec6f8;
   padding: 20px 0;
-  margin: 60px 0 40px;
+  margin: 80px 0 40px;
 }
 
 .staff-blog__title {
@@ -120,6 +108,7 @@
   display: flex;
   justify-content: center;
   gap: 60px;
+  margin-bottom: 80px;
 }
 
 .staff-card {
@@ -178,53 +167,6 @@
   }
 }
 
-/* header の内容は header.css に書きましょう */
-@media (max-width: 767px) {
-  .header {
-    flex-direction: column;
-    gap: 8px;
-    padding: 10px;
-  }
-  .header .flex {
-    justify-content: center;
-    gap: 0;
-  }
-  .header .menu-list {
-    margin: 0;
-  }
-  .header .menu-list a {
-    padding: 12px 8px;
-    font-size: 14px;
-    white-space: nowrap;
-  }
-  .hero {
-    padding: 30px 20px;
-  }
-  .hero__title {
-    font-size: 36px;
-    -webkit-text-stroke: 8px #e60012;
-  }
-}
-
-@media (max-width: 1023px) {
-  .header {
-    flex-direction: column;
-    gap: 8px;
-    padding: 10px;
-  }
-  .header .flex {
-    justify-content: center;
-    gap: 16px;
-  }
-  .header .menu-list {
-    margin: 0;
-  }
-  .header .menu-list a {
-    padding: 12px 8px;
-    white-space: nowrap;
-  }
-}
-
 .box-size {
   width: 200px;
   height: 100px;
@@ -253,5 +195,13 @@
 @media (min-width: 765px) {
   .test {
     display: flex;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    padding: 16px;
   }
 }
